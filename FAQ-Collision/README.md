@@ -10,4 +10,4 @@ Test: `node test.mjs`
 
 Na później: obsługa dat obowiązywania instrukcji.
 
-Wojciech Żydek · grudzień 2026 · projekt portfolio przygotowany z pomocą Codex.
+Wojciech Żydek · grudzień 2026 · projekt portfolio
